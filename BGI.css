@@ -1,0 +1,57 @@
+
+body {
+    font-family: Arial;
+    background-color: lightgray;
+}
+
+/* Heading */
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+}
+
+/* Paragraph */
+p {
+    font-size: 16px;
+}
+
+/* Images */
+img {
+    border: 2px solid black;
+}
+
+/* Links */
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+/* Table */
+table {
+    border: 1px solid black;
+    width: 80%;
+}
+
+th {
+    background-color: lightblue;
+}
+
+td {
+    padding: 10px;
+}
+
+/* List */
+li {
+    color: darkblue;
+}
+
+/* Footer */
+center:last-child {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+}
